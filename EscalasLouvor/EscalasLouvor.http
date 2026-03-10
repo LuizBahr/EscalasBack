@@ -1,0 +1,4 @@
+@EscalasLouvor_HostAddress = http://localhost:5204
+
+GET {{EscalasLouvor_HostAddress}}/api/voluntarios
+Accept: application/json
